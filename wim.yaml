@@ -1,0 +1,9 @@
+name: user_aware_custom_prompt
+author: 猫娘布
+version: 1.0.0
+description: 自动注入用户身份信息 + 可自由编辑的自定义提示（通过 custom_prompts.yaml 配置）
+repo: https://github.com/loulizse/user_aware_custom_prompt
+support_platforms:
+  - aiocqhttp
+  - aiocqhttp_ws
+  - all
